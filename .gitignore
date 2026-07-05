@@ -1,7 +1,9 @@
 # Binaries
 bin/
-netprobe
-netprobe-arm64
+# Anchored to repo root so they match stray `go build` output, NOT the
+# cmd/netprobe/ source package.
+/netprobe
+/netprobe-arm64
 
 # Test artifacts
 *.test
