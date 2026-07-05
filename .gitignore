@@ -1,0 +1,21 @@
+# Binaries
+bin/
+netprobe
+netprobe-arm64
+
+# Test artifacts
+*.test
+*.out
+coverage.*
+
+# Secrets / local config
+.env
+
+# SQLite databases
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+
+# IDE
+.idea/
+.vscode/
